@@ -1,0 +1,24 @@
+dataset,sample_id,title,cultivar,tissue,age,condition,group_in_analysis,platform
+GSE78504,GSM2071705,IR64_roots_DD75%_replicate 1,IR64,roots,25 days after sowing,drought,treatment,GPL21470
+GSE78504,GSM2071706,IR64_roots_DD75%_replicate 2,IR64,roots,25 days after sowing,drought,treatment,GPL21470
+GSE78504,GSM2071707,IR64_roots_DD75%_replicate 3,IR64,roots,25 days after sowing,drought,treatment,GPL21470
+GSE78504,GSM2071708,IR64_roots_WW_replicate 1,IR64,roots,25 days after sowing,control,control,GPL21470
+GSE78504,GSM2071709,IR64_roots_WW_replicate 2,IR64,roots,25 days after sowing,control,control,GPL21470
+GSE78504,GSM2071710,IR64_roots_WW_replicate 3,IR64,roots,25 days after sowing,control,control,GPL21470
+GSE78504,GSM2071711,481-B_roots_DD75%_replicate 1,481-B,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071712,481-B_roots_DD75%_replicate 2,481-B,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071713,481-B_roots_DD75%_replicate 3,481-B,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071714,481-B_roots_WW_replicate 1,481-B,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071715,481-B_roots_WW_replicate 2,481-B,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071716,481-B_roots_WW_replicate 3,481-B,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071717,OsNAM Event 2_roots_DD75%_replicate 1,OsNAM Event 2,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071718,OsNAM Event 2_roots_DD75%_replicate 2,OsNAM Event 2,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071719,OsNAM Event 2_roots_DD75%_replicate 3,OsNAM Event 2,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071720,OsNAM Event 2_roots_WW_replicate 1,OsNAM Event 2,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071721,OsNAM Event 2_roots_WW_replicate 3,OsNAM Event 2,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071722,Vandana_roots_DD75%_replicate 1,Vandana,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071723,Vandana_roots_DD75%_replicate 2,Vandana,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071724,Vandana_roots_DD75%_replicate 3,Vandana,roots,25 days after sowing,drought,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071725,Vandana_roots_WW_replicate 1,Vandana,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071726,Vandana_roots_WW_replicate 2,Vandana,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
+GSE78504,GSM2071727,Vandana_roots_WW_replicate 3,Vandana,roots,25 days after sowing,control,excluded_other_cultivar,GPL21470
