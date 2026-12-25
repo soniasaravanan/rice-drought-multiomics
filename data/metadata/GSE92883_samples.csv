@@ -7,8 +7,6 @@ GSE92883,GSM2440720,Nootripathu Control Root biological_Rep_I,Nootripathu,Drough
 GSE92883,GSM2440721,Nootripathu Control Root biological_Rep_II,Nootripathu,Drought tolerant,Roots,Control,excluded_other_cultivar,GPL2025
 GSE92883,GSM2440722,Nootripathu Stress Root biological_Rep_I,Nootripathu,Drought tolerant,Roots,Stress,excluded_other_cultivar,GPL2025
 GSE92883,GSM2440723,Nootripathu Stress Root biological_Rep_II,Nootripathu,Drought tolerant,Roots,Stress,excluded_other_cultivar,GPL2025
-```[cite: 30]
+```[cite: 30, 31]
 
-*(Also nice catch for your Methods/Limitations later: `GSE92883` is a **lowland shallow-rooted vs. upland deep-rooted** indica comparison grown in 1 m PVC pipes under gradual drought, while `GSE78504` is a **25-day-old seedling** `DD75%` drought assay—noting that makes your cross-study interpretation super sharp.)*
-
-Ready for your **`sra_metagenome_runs.csv`** metadata or your first R script whenever you are!
+Once you paste and click **Commit changes...**, GitHub should render it as a neat, searchable 9-column table.
