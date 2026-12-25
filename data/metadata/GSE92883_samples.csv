@@ -7,6 +7,3 @@ GSE92883,GSM2440720,Nootripathu Control Root biological_Rep_I,Nootripathu,Drough
 GSE92883,GSM2440721,Nootripathu Control Root biological_Rep_II,Nootripathu,Drought tolerant,Roots,Control,excluded_other_cultivar,GPL2025
 GSE92883,GSM2440722,Nootripathu Stress Root biological_Rep_I,Nootripathu,Drought tolerant,Roots,Stress,excluded_other_cultivar,GPL2025
 GSE92883,GSM2440723,Nootripathu Stress Root biological_Rep_II,Nootripathu,Drought tolerant,Roots,Stress,excluded_other_cultivar,GPL2025
-```[cite: 30, 31]
-
-Once you paste and click **Commit changes...**, GitHub should render it as a neat, searchable 9-column table.
