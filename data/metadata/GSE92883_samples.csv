@@ -1,0 +1,9 @@
+dataset,sample_id,title,cultivar,drought_phenotype,tissue,condition,group_in_analysis
+GSE92883,GSM2440716,IR20 Control Root biological_Rep_I,IR20,Drought susceptible,Roots,Control,control
+GSE92883,GSM2440717,IR20 Control Root biological_Rep_II,IR20,Drought susceptible,Roots,Control,control
+GSE92883,GSM2440718,IR20 Stress Root biological_Rep_I,IR20,Drought susceptible,Roots,Stress,treatment
+GSE92883,GSM2440719,IR20 Stress Root biological_Rep_II,IR20,Drought susceptible,Roots,Stress,treatment
+GSE92883,GSM2440720,Nootripathu Control Root biological_Rep_I,Nootripathu,Drought tolerant,Roots,Control,excluded_other_cultivar
+GSE92883,GSM2440721,Nootripathu Control Root biological_Rep_II,Nootripathu,Drought tolerant,Roots,Control,excluded_other_cultivar
+GSE92883,GSM2440722,Nootripathu Stress Root biological_Rep_I,Nootripathu,Drought tolerant,Roots,Stress,excluded_other_cultivar
+GSE92883,GSM2440723,Nootripathu Stress Root biological_Rep_II,Nootripathu,Drought tolerant,Roots,Stress,excluded_other_cultivar
